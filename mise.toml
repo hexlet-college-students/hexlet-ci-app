@@ -5,7 +5,7 @@
 betterleaks = "latest"
 "github:agent-sh/agnix" = "latest"
 hk = "2"
-jactionlint = "latest"
+"github:rhysd/actionlint" = "latest"
 lychee = "latest"
 node = "26"
 "npm:@commitlint/cli" = "latest"
