@@ -2,6 +2,8 @@ setup: install build
 
 install:
 	pnpm install
+install2:
+	pnpm install
 
 build:
 	pnpm run build
