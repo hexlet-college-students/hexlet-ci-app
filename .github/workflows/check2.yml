@@ -15,7 +15,5 @@ jobs:
         run: history
       - name: make test
         run: make test
-      - name: check lint 
+      - name: check lint
         run: make lint
-    
-        
